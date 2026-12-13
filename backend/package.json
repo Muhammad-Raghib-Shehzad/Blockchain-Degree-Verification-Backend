@@ -1,0 +1,16 @@
+{
+  "name": "degree-verification",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix blockchain install && npm --prefix backend install",
+    "chain": "npm --prefix blockchain run node",
+    "test:contract": "npm --prefix blockchain test",
+    "deploy": "npm --prefix blockchain run deploy",
+    "seed:hec": "npm --prefix backend run seed:hec",
+    "resync": "npm --prefix backend run resync",
+    "chain:fresh": "npm run deploy && npm run resync",
+    "dev": "npm --prefix backend run dev",
+    "pdfs": "node postman/make-sample-pdfs.js"
+  }
+}
